@@ -1,6 +1,6 @@
 # Hi, I'm Marina Herrera 👋
 
-### Data Analyst | MSBA, Florida State University
+### Data Analyst | MSBA, Florida State University (2026)
 I turn messy business data into clear answers, and I automate the reports people rebuild by hand.
 
 ---
