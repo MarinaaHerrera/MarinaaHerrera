@@ -1,7 +1,7 @@
 # Hi, I'm Marina Herrera 👋
 
-### MSBA Candidate | Data-Driven Business Analyst 
-I am currently pursuing my Master of Science in Business Analytics at Florida State University (Expected August 2026). I specialize in transforming complex datasets into strategic business insights using modern data stacks.
+### Data Analyst | MSBA, Florida State University (2026)
+I turn messy business data into clear answers, and I automate the reports people rebuild by hand.
 
 ---
 
@@ -9,20 +9,20 @@ I am currently pursuing my Master of Science in Business Analytics at Florida St
 - **Languages:** Python (Pandas, NumPy, Scikit-Learn), SQL
 - **Data Warehousing:** Snowflake
 - **Visualization:** Tableau, Power BI, Matplotlib
+- **Automation:** Power Automate, Office Scripts (TypeScript in Excel)
 - **Tools:** Git, GitHub, Excel
 
 ---
 
 ### 🚀 Key Focus Areas
 - **Predictive Modeling:** Developing machine learning solutions for real-world business problems.
-- **Automation:** Streamlining workflows and data pipelines using Python.
+- **Automation:** Replacing manual Excel work with Office Scripts and scheduled Power Automate flows.
 - **Marketing Analytics:** Analyzing consumer behavior and market trends to drive growth.
 
 ---
 
 ### 📍 Logistics
 - **Current Location:** Tallahassee, FL
-- **Relocation:** Open to major city hubs (NYC, Austin, Charlotte, etc.)
-- **Availability:** August 2026
+- **Open to:** Remote roles, or relocating to a major city (NYC, Austin, Charlotte, etc.)
 
-www.linkedin.com/in/marina-herrera | [https://github.com/MarinaaHerrera/Data-Portfolio](https://github.com/MarinaaHerrera/Data-Portfolio)
+[LinkedIn](https://www.linkedin.com/in/marina-herrera) | [Data portfolio](https://github.com/MarinaaHerrera/Data-Portfolio)
